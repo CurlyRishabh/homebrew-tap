@@ -1,6 +1,6 @@
 cask "voicetype" do
-  version "1.2"
-  sha256 "09964020653487fcbab3b42993e9ece2bdb683706a6c9e1cc719ba9625f2027e"
+  version "1.3"
+  sha256 "f741b903fbf5c4c940a0e6ec238770124ca907b76b751790d6c75d0bfb7d1811"
 
   url "https://github.com/CurlyRishabh/VoiceType/releases/download/v#{version}/VoiceType.dmg"
   name "VoiceType"
