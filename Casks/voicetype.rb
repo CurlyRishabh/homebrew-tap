@@ -1,8 +1,9 @@
 cask "voicetype" do
-  version "1.5"
-  sha256 "31b7dcbe0b1afeae47a0d9ae6bf814c0f466cc1d702e77ca45143ba3661d38e6"
+  version "1.6"
+  sha256 "360535c16740399de74ea677072c833a7534e562cf19b89ae5339e76c1c6ddc2"
 
-  url "https://github.com/CurlyRishabh/VoiceType/releases/download/v#{version}/VoiceType.dmg"
+  # The app only: the speech model comes from the voicetype-model cask.
+  url "https://github.com/CurlyRishabh/VoiceType/releases/download/v#{version}/VoiceType-lite.dmg"
   name "VoiceType"
   desc "Private, offline voice typing (English, Hindi, Hinglish)"
   homepage "https://github.com/CurlyRishabh/VoiceType"
