@@ -1,6 +1,6 @@
 cask "voicetype" do
-  version "1.6"
-  sha256 "360535c16740399de74ea677072c833a7534e562cf19b89ae5339e76c1c6ddc2"
+  version "1.7"
+  sha256 "733464b86e348d38e4fc0d56579d4ab0bdd583fccff364edccbba060fd73e8ae"
 
   # The app only: the speech model comes from the voicetype-model cask.
   url "https://github.com/CurlyRishabh/VoiceType/releases/download/v#{version}/VoiceType-lite.dmg"
